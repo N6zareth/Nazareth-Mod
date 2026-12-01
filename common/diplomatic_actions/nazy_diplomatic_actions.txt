@@ -40,46 +40,74 @@ offermilaccess = { # OFFER MIL ACCESS
 
 warningaction = {
 	condition = {
+		tooltip = nazy_diplo_actions_tt
 		potential = {
-			always = no
+			ai = no
+		}
+		allow = {
+			ROOT = {
+				ai = no
+			}
 		}
 	}
 	condition = {
 		allow = {
-			always = no
+			ROOT = {
+				ai = no
+			}
 		}
 	}
 }
 
 guaranteeaction = {
 	condition = {
+		tooltip = nazy_diplo_actions_tt
 		potential = {
-			always = no
+			ai = no
+		}
+		allow = {
+			ROOT = {
+				ai = no
+			}
 		}
 	}
 	condition = {
 		allow = {
-			always = no
+			ROOT = {
+				ai = no
+			}
 		}
 	}
 }
 
 threaten_war = {
 	condition = {
+		tooltip = nazy_diplo_actions_tt
 		potential = {
-			always = no
+			ai = no
+		}
+		allow = {
+			ROOT = {
+				ai = no
+			}
 		}
 	}
 	condition = {
 		allow = {
-			always = no
+			ROOT = {
+				ai = no
+			}
 		}
 	}
 }
 
 enforce_peace = {
 	condition = {
+		tooltip = nazy_diplo_actions_tt
 		potential = {
+			ai = no
+		}
+		allow = {
 			ROOT = {
 				ai = no
 			}

@@ -1,0 +1,33 @@
+# -- Potential is the trigger for the condition to apply. If this is true, the country cannot do the action. Potential also defines whether the tooltip is shown.
+
+# -- Allow is the trigger for the condition to be ignored. If this is true, the country can do the action, despite the Potential trigger. 
+
+can_colonize_province = {
+	condition = { # Cant colonize those province
+		potential = {
+			has_province_flag = cant_colonize_bertus_flag
+		}
+		allow = {
+			always = no
+		}
+	}
+}
+
+can_make_state = {
+	condition = {
+		potential = {
+			FROM = {
+				# If the country owns all provinces in the area, then they CANNOT do this action.
+				# So the condition MUST be wrapped in NOT = {}
+				NOT = {
+					owns_all_provinces = {
+						area = ROOT
+					}
+				}
+			}
+		}
+		allow = {
+			always = no
+		}
+	}
+}

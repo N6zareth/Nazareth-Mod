@@ -2,7 +2,7 @@ designate_march = {
 	condition = {
 		allow = {
 			ROOT = {
-				has_idea_group = influence_ideas
+				full_idea_group = influence_ideas
 			}
 		}
 	}

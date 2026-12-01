@@ -82,3 +82,5 @@
  nazy_bra_dev:0 "Hugenot Immigration"
 
  gir_act_of_union_at:1 "If we have formed @GIR §Y[GIR.GetName]§!:"
+
+ nazy_must_own_entire_area_to_state_tt:0 "You must own and have a core on every province in in an state to turn it into a state\n§RWARNING!§! Provinces that are NOT in a §YState§! suffer local defensive penalties and are cheaper to take in peace deals."

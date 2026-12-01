@@ -107,7 +107,7 @@ economic_ideas = {
 		inflation_reduction = 0.1
 	}
 	merchant_passes = {
-		allowed_num_of_manufactories = 1
+		global_allowed_num_of_manufactories  = 1
 	}
 	efficient_mining = {
 		gold_depletion_chance_modifier = -1
@@ -119,7 +119,7 @@ economic_ideas = {
 		land_maintenance_modifier = -0.1
 	}
 	smithian_economics = { 	
-		trade_goods_size = 0.1
+		global_trade_goods_size = 0.1
 		production_efficiency = 0.15
  	}	
 

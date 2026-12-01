@@ -879,10 +879,10 @@ influence_ideas = {
 	bonus = {
 		unjustified_demands = -0.5
         diplomatic_annexation_cost = -0.33
+		custom_tooltip = nazy_influence_ideas_establish_marches
 	}
 
 	tribute_system = {
-		global_tax_income = 144
 		vassal_income = 0.75
 		annexation_relations_impact	= -1
 	}
@@ -893,7 +893,7 @@ influence_ideas = {
 	}
 	
 	integrated_elites = {
-		vassal_forcelimit_bonus = 1
+		vassal_forcelimit_bonus = 0.75
         vassal_naval_forcelimit_bonus = 1
 	}
 	buffer_states = {

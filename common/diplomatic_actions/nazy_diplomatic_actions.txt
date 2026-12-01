@@ -1,3 +1,13 @@
+designate_march = {
+	condition = {
+		allow = {
+			ROOT = {
+				has_idea_group = influence_ideas
+			}
+		}
+	}
+}
+
 milaccess = { # REQUEST MIL ACCESS
 	condition = {
 		tooltip = nazy_diplo_actions_tt

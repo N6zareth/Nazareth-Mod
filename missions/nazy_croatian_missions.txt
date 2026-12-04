@@ -980,7 +980,7 @@
 			137 = {
 				owned_by = ROOT
 				is_core = ROOT
-				has_center_of_trade_of_level = 3
+				province_has_center_of_trade_of_level = 3
 				OR = {
 					has_building = dock
 					has_building = drydock

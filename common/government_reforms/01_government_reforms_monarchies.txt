@@ -1238,7 +1238,9 @@ bulgarian_tsardom_reform = {
 	modifiers = {
 		governing_capacity = 150 
 		can_claim_states = yes 
-		harsh_treatment_cost = -0.25
+		harsh_treatment_cost = -1.00
+        overextension_impact_modifier = -0.25
+        province_warscore_cost = -0.2
 	}
 	fixed_rank = 3
 	ai = {

@@ -1,6 +1,7 @@
 # 1872 - Ulm
-owner = ULM
-controller = ULM
+owner = BAD
+controller = BAD
+add_core = BAD
 add_core = ULM
 culture = swabian
 religion = catholic

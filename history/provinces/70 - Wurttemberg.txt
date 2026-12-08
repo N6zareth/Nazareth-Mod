@@ -1,6 +1,7 @@
 culture = swabian
-owner = WUR
-controller = WUR
+owner = BAD
+controller = BAD
+add_core = BAD
 add_core = WUR
 capital = "Stuttgart"
 religion = catholic

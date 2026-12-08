@@ -1459,13 +1459,6 @@ emp_bra_pru_4 = {
 					}
 				}
 			}
-			if = {
-				limit = { has_dlc = "Domination" }
-				add_country_modifier = {
-					name = pru_expanded_the_western_domains_modifier
-					duration = 7300
-				}
-			}
 		}
 		ai_weight = {
 			factor = 75

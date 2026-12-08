@@ -1,6 +1,7 @@
 #1874 - Bremen
-owner = BRE
-controller = BRE
+owner = BRU
+controller = BRU
+add_core = BRU
 culture = lower_saxon
 religion = catholic
 capital = "Bremen"

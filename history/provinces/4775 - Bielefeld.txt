@@ -1,6 +1,7 @@
 # 4775 - Bielefeld
-owner = BRG
-controller = BRG
+owner = BRU
+controller = BRU
+add_core = BRU
 add_core = BRG
 add_core = LPP
 culture = hannoverian

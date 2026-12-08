@@ -1,6 +1,7 @@
 #55 - Oldenburg
-owner = OLD
-controller = OLD
+owner = BRU
+controller = BRU
+add_core = BRU
 culture = hannoverian
 religion = catholic
 capital = "Oldenburg"

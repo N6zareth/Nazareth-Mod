@@ -1103,3 +1103,6 @@ ISR = "countries/Israel.txt"
 #HAH = countries/Hashshashin.txt
 #TEM = countries/KnightsTemplar.txt
 #TRL = countries/Trapalanda.txt
+
+# North German Confederation
+NGF = "countries/NorthGermanFederation.txt"

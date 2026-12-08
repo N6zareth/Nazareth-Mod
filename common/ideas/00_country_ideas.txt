@@ -6734,8 +6734,8 @@ LVA_ideas = {
 
 BUL_ideas = {
 	start = {	
-		ae_impact = -0.25
-		core_creation = -0.25	
+		ae_impact = -0.2
+		core_creation = -0.2	
 	}
 	
 	bonus = {
@@ -6751,7 +6751,7 @@ BUL_ideas = {
 		development_cost_in_primary_culture = -0.125
 	}
 	bul_idea_2 = {
-		same_culture_advisor_cost = -0.2	
+		same_culture_advisor_cost = -0.05	
 	}
 	bul_idea_3 = {
  		manpower_in_own_culture_provinces = 0.33
@@ -6767,8 +6767,8 @@ BUL_ideas = {
         reserves_organisation = 0.33
 	}
 	bul_idea_7 = {
-		merchants = 1
-        global_trade_goods_size = 0.2
+		relation_with_same_culture = 50
+        merchants = 1
 	}
 }
 

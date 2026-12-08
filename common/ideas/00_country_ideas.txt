@@ -6734,8 +6734,8 @@ LVA_ideas = {
 
 BUL_ideas = {
 	start = {	
-		merchants = 1
-		core_creation = -0.1		
+		global_trade_goods_size_modifier = 0.2
+		core_creation = -0.25		
 	}
 	
 	bonus = {
@@ -6748,29 +6748,27 @@ BUL_ideas = {
 	free = yes
 	
 	bul_idea_1 = {
-		stability_cost_modifier = -0.1
+		development_cost_in_primary_culture = -0.125
 	}
 	bul_idea_2 = {
-		global_heretic_missionary_strength = 0.02		
+		same_culture_advisor_cost = -0.2	
 	}
 	bul_idea_3 = {
- 		global_unrest = -1
+ 		manpower_in_own_culture_provinces = 0.33
 	}
 	bul_idea_4 = {
-		infantry_cost = -0.1
+		regiment_manpower_usage = -0.2
 	}
 	bul_idea_5 = {
-		prestige = 1
+        centralize_state_cost = -0.9
 	}
 	bul_idea_6 = {
 		land_morale = 0.10
+        reserves_organisation = 0.33
 	}
 	bul_idea_7 = {
-		legitimacy = 1
-		devotion = 1
-		republican_tradition = 0.3
-		meritocracy = 1
-		horde_unity = 1
+		merchants = 1
+        global_trade_goods_size = 0.2
 	}
 }
 

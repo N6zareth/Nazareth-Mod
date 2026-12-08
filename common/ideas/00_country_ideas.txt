@@ -16670,7 +16670,7 @@ SWA_ideas = {
 		advisor_cost = -0.15
 	}
 	swa_hohenstaufen_emperors = {
-		development_cost_modifier = -0.05
+		development_cost_modifier = -0.075
 	}
 	swa_barbarossas_legacy = {
         global_manpower_modifier = 0.2

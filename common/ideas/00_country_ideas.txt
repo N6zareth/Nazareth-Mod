@@ -6734,7 +6734,7 @@ LVA_ideas = {
 
 BUL_ideas = {
 	start = {	
-		global_trade_goods_size_modifier = 0.2
+		global_trade_goods_size_modifier = 0.1
 		core_creation = -0.25		
 	}
 	

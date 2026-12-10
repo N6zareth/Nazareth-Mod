@@ -1,5 +1,6 @@
-owner = KNZ
-controller = KNZ
+owner = BAD
+controller = BAD
+add_core = BAD
 capital = "Konstanz"
 is_city = yes
 culture = swabian

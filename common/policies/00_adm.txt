@@ -936,7 +936,6 @@ the_statute_of_monopolies = {
 	production_efficiency = 0.1
 	trade_efficiency = 0.1
 
-
 	effect = {}
 	removed_effect = {}
 	ai_will_do = {

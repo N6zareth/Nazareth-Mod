@@ -1,6 +1,7 @@
 #4772 - Celle
-owner = LUN
-controller = LUN
+owner = BRU
+controller = BRU
+add_core = BRU
 add_core = LUN
 culture = lower_saxon
 religion = catholic

@@ -49,6 +49,24 @@ country_decisions = {
 			}
 		}
 	}
+
+    nazy_jewish_decision = {
+        color = { 166 0 0 }
+        potential = {
+            ai = no
+            NOT = { has_country_flag = super_duper_blahbvlah }
+            is_part_of_hre = yes
+        }
+
+        effect = {
+            change_religion = jewish
+            add_country_modifier = {
+                name = "nazy_temp_norse_modifier"
+                duration = 3650
+            }
+            set_country_flag = super_duper_blahbvlah
+        }
+    }
 	
 	sea_state_edicts_decision = {
 		color = { 166 0 0 }

@@ -330,18 +330,18 @@ native_aggressiveness = {
 	local_colonist_placement_chance = -0.01
 }
 
-core = {
+core = { # cored province inside a state
 	local_tax_modifier = 0.75				#90% more in a core
 	local_manpower_modifier = 0.75			#75% more in a core
 	local_sailors_modifier = 0.75
 	local_development_cost = -0.1
 }
 
-non_core = {
+non_core = { # non-cored province inside a state
 	local_missionary_strength = -0.02
 }
 
-colonial_core = {
+colonial_core = { # territorial core inside a state
 	local_tax_modifier = 0.75				#90% more in a core
 	local_manpower_modifier = 0.75			#75% more in a core
 	local_sailors_modifier = 0.75
@@ -350,19 +350,23 @@ colonial_core = {
 	local_governing_cost = -0.5
 }
 
-territory_core = {
+territory_core = { # territorial core inside a territory
 	local_tax_modifier = 0.75				#90% more in a core
 	local_manpower_modifier = 0.75			#75% more in a core
 	local_sailors_modifier = 0.75
 	local_missionary_strength = -0.02
 	min_local_autonomy = 90
 	local_governing_cost = -0.75
+	local_warscore_cost_modifier  = -0.33
+	local_defensiveness  = -0.15
 }
 
-territory_non_core = {
+territory_non_core = { # non-cored province inside a territory
 	local_missionary_strength = -0.02
 	min_local_autonomy = 90
 	local_governing_cost = -0.75
+	local_warscore_cost_modifier  = -0.33
+	local_defensiveness  = -0.15
 }
 
 march_bonus = {

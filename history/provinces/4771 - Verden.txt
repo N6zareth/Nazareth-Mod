@@ -1,6 +1,7 @@
 #4771 - Verden
-owner = VER
-controller = VER
+owner = BRU
+controller = BRU
+add_core = BRU
 culture = lower_saxon
 religion = catholic
 capital = "Verden"

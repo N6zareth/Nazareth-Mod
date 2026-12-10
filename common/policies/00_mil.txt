@@ -765,7 +765,7 @@ unified_army_command = {
 		full_idea_group = influence_ideas
 	}	
 	
-	vassal_forcelimit_bonus = 1
+	vassal_forcelimit_bonus = 0.25
 	reduced_liberty_desire = 10
 	
 	effect = {}

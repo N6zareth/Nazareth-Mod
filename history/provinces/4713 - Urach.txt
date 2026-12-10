@@ -1,5 +1,6 @@
-owner = WUR
-controller = WUR
+owner = BAD
+controller = BAD
+add_core = BAD
 capital = "Reutlingen"
 is_city = yes
 culture = swabian

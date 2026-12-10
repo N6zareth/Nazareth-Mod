@@ -12349,7 +12349,7 @@ nazy_city_of_ragusa = {
 			ship_recruit_speed = -0.1
 		}
 		country_modifiers = {
-			trade_goods_size_modifier = 0.05
+			trade_efficiency = 0.05
 		}
 		on_upgraded = {
 		}
@@ -12371,7 +12371,7 @@ nazy_city_of_ragusa = {
 			ship_recruit_speed = -0.2
 		}
 		country_modifiers = {
-			trade_goods_size_modifier = 0.1
+			trade_efficiency = 0.1
 		}
 		on_upgraded = {
 		}
@@ -12392,7 +12392,7 @@ nazy_city_of_ragusa = {
 			ship_recruit_speed = -0.33
 		}
 		country_modifiers = {
-			trade_goods_size_modifier = 0.15
+			trade_efficiency = 0.15
 			own_coast_naval_combat_bonus = 1
 		}
 		on_upgraded = {

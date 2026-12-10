@@ -1,6 +1,7 @@
 #68 - Memmingen
-owner = MEM
-controller = MEM
+owner = BAD
+controller = BAD
+add_core = BAD
 add_core = MEM
 culture = swabian
 religion = catholic

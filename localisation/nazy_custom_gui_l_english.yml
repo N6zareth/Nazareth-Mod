@@ -28,6 +28,12 @@
 
  naz_drainage:0 "Drained Province"
 
+ nazy_drylands_tt:0 "§GThe irrigation of [Root.Province.GetName]\n§!Pave the way for urban development at a hefty price."
+ nazy_drylands_tt2:0 "Have at least §Y150.0§!¤"
+ nazy_drylands_tt3:0 "Administrative Power at least §Y30§!"
+ nazy_drylands_tt4:0 "Not already improved [Root.Province.GetName]"
+ naz_drylands_improvement:0 "Irrigated Province"
+
  
 
  # Wool to Cloth

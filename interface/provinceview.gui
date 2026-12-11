@@ -606,6 +606,13 @@ guiTypes = {
 			}
 
 			guiButtonType = {
+				name = "nazy_drylands_button"
+				position = { x = 447 y = -16 }
+				quadTextureSprite = "nazy_irrigation_icon"
+				scripted = yes
+			}
+
+			guiButtonType = {
 				name = "nazy_cloth_change_button"
 				position = { x = 447 y = 20 }
 				quadTextureSprite = "nazy_cloth_change_icon"

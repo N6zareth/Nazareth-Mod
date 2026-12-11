@@ -64,3 +64,7 @@ naz_drainage = {
 	local_attacker_dice_roll_bonus = 1
 	supply_limit = 3
 }
+naz_drylands_improvement = {
+	local_development_cost = -0.05
+	supply_limit = 2
+}

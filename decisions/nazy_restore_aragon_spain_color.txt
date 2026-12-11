@@ -1,0 +1,21 @@
+country_decisions = {
+
+	restore_aragon_spain_color_decision = {
+		major = yes
+		potential = {
+			tag = SPA
+			was_tag = ARA
+			NOT = { has_country_flag = has_overriden_color_flag }
+		}
+		allow = {
+			is_at_war = no
+		}
+		effect = {
+			change_country_color = { color = { 166 68 72 } }
+			set_country_flag = has_overriden_color_flag
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

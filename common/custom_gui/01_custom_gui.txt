@@ -163,7 +163,7 @@ custom_button = {
         custom_trigger_tooltip = {
             tooltip = nazy_irrigation_tt_21
 		    FROM = {
-			    treasury = -400
+			    treasury = 400
 		    }
         }
         custom_trigger_tooltip = {
@@ -212,7 +212,7 @@ custom_button = {
         custom_trigger_tooltip = {
             tooltip = nazy_deforestation2_tt2
 		    FROM = {
-			    treasury = -150
+			    treasury = 150
 		    }
         }
         custom_trigger_tooltip = {
@@ -320,7 +320,7 @@ custom_button = {
                 dip_power = 15
             }
         }
-        development = 30
+        development = 25
         custom_trigger_tooltip = {
             tooltip = nazy_cloth_change_tt4
             NOT = { has_province_flag = nazy_cloth_change_flag }

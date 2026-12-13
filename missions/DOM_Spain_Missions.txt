@@ -3063,6 +3063,14 @@ dom_cas_missions_4_b = {
 				name = ara_med_claim_modifier
 				duration = 5475
 			}
+			if = {
+				limit = { exists = NAP }
+				add_casus_belli = {
+					type = cb_restore_personal_union
+					months = 360
+					target = NAP
+				}
+			}
 			capital_scope = {
 				add_building = shipyard 
 				add_base_production = 1

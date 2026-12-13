@@ -1,0 +1,70 @@
+
+l_english:
+ # --- Top Row (Row 1) ---
+ syr_damascus_steel_title:0 "Damascus Steel"
+ syr_damascus_steel_desc:0 "Renowned across the world for blades of unmatched sharpness and strength, the steelworkers of Damascus represent the pinnacle of metallurgy. By dominating global iron production, we shall cement Damascus as the premier foundry of the world."
+ syr_fortify_mount_lebanon_title:0 "Fortify Mount Lebanon"
+ syr_fortify_mount_lebanon_desc:0 "By anchoring our defenses in the rugged heights of Mount Lebanon, we can shield our heartland from invasion while turning its mountain passes and ports into a thriving hub of Levantine commerce."
+ syr_tyrian_dyes_revival_title:0 "Revive the Tyrian Dye Works"
+ syr_tyrian_dyes_revival_desc:0 "The ancient coastal cities of Sidon and Tyre were once famed across the Mediterranean for priceless purple dyes. By developing Sidon into a major urban center, we can restore its legendary dye workshops and flood the markets with luxury textiles."
+ syr_palmyra_restored_title:0 "Palmyra Restored"
+ syr_palmyra_restored_desc:0 "Once the jewel of a desert empire, the oasis city of Palmyra has lain in quiet ruin for centuries. By expanding its civic infrastructure and irrigation works, we can transform Tadmor into a thriving caravan hub and military bastion once more."
+ syr_aleppo_forts_title:0 "Aleppo Forts"
+ syr_aleppo_forts_desc:0 "Crowned by its towering ancient citadel, Aleppo guards the northern approaches to Syria and the terminus of the Silk Road. Expanding its fortifications alongside its grand mosques and bustling bazaars will secure both our northern border and our commercial wealth."
+
+ # --- Central Spine (Rows 2, 3, 4) ---
+ syr_unite_the_army_title:0 "Marshal the Syrian Host"
+ syr_unite_the_army_desc:0 "With our heartland fortified, our trade flourishing, and our workshops humming, Damascus can now field an army worthy of a great power. By mobilizing our forces to their full strength, we can press our rightful claims across the southern Levant."
+ syr_unite_the_levant_title:0 "Unite the Levant"
+ syr_unite_the_levant_desc:0 "From Jerusalem to the desert borderlands, all of Bilad al-Sham now answers to Damascus. With our homeland whole, our gaze turns eastward across the Euphrates toward the ancient lands of the Mashriq."
+ syr_conquer_mashriq_title:0 "Fall of Baghdad"
+ syr_conquer_mashriq_desc:0 "With Syrian banners flying over the walls of Baghdad, resistance across Mesopotamia collapses overnight. The lands of the Mashriq submit to the authority of Damascus."
+
+ # --- Bottom Branches: Slot 1 (Rows 5, 6) ---
+ syr_dead_sea_scrolls_title:0 "Dead Sea Scrolls"
+ syr_dead_sea_scrolls_desc:0 "With the sacred lands around Jerusalem and the Dead Sea united under the Shia faith, scholars uncover ancient manuscripts hidden in the desert cliffs—igniting religious fervor across our realm and pointing our armies toward Egypt."
+ syr_third_impact_title:0 "Third Impact"
+ syr_third_impact_desc:0 "With the Nile valley brought to heel beneath our banners, a third great age of Near Eastern hegemony dawns. Proclaiming the restoration of the Assyrian Empire, our artillery thunder echoes westward across North Africa."
+
+ # --- Bottom Branches: Slot 2 (Rows 5, 6) ---
+ syr_gateway_to_anatolia_title:0 "Gateway to Anatolia"
+ syr_gateway_to_anatolia_desc:0 "By building Antioch into a thriving northern metropolis, we establish the staging ground needed to project Syrian power through the Cilician Gates and across the Anatolian plateau."
+ syr_hittite_legacy_title:0 "Hittite Legacy"
+ syr_hittite_legacy_desc:0 "Deep in the Anatolian heartland, our engineers reopen the ancient copper workings once exploited by the Hittite kings—flooding our foundries with ore and driving global demand for copper skyward."
+
+ # --- Bottom Branches: Slot 3 (Rows 5, 6) ---
+ syr_develop_mesopotamia_title:0 "Develop Mesopotamia"
+ syr_develop_mesopotamia_desc:0 "By restoring the ancient canal networks between the Tigris and Euphrates and expanding every city across the Mashriq, the Fertile Crescent becomes an unmatched engine of agricultural and commercial wealth."
+ syr_levant_trade_supremacy_title:0 "Crossroads of the World"
+ syr_levant_trade_supremacy_desc:0 "With the riches of Asia and Mesopotamia funneling directly into Aleppo, the Levant eclipses every market on Earth. Flush with capital, the cities of Iraq expand into sprawling centers of industry."
+
+ # --- Bottom Branches: Slot 4 (Rows 5, 6) ---
+ syr_basra_trade_hub_title:0 "Pearl of the Gulf"
+ syr_basra_trade_hub_desc:0 "By elevating Basra into a premier world port at the head of the Persian Gulf, Syrian merchants command the maritime routes stretching into the Arabian Peninsula and beyond."
+ syr_dilmun_conquest_title:0 "Dilmun Conquest"
+ syr_dilmun_conquest_desc:0 "Subjugating the coastal sheikhdoms of Al-Haasa and the ancient trading ports of Dilmun secures our grip over the pearl fisheries and spice routes of the Gulf."
+
+ # --- Bottom Branches: Slot 5 (Rows 5, 6) ---
+ syr_baghdad_metropolis_title:0 "Rebuild the Round City"
+ syr_baghdad_metropolis_desc:0 "Restoring Baghdad's grand mosques, markets, and academies turns the city into an administrative powerhouse capable of supporting a full-scale campaign across the Zagros Mountains into Persia."
+ syr_conquer_persia_title:0 "Masters of the Iranian Plateau"
+ syr_conquer_persia_desc:0 "By conquering the heartlands of Persia and blending Levantine siegecraft with Iranian cavalry traditions, our generals reach legendary heights of tactical brilliance while our administration adopts a centralized imperial bureaucracy."
+
+ # --- Modifiers, Trade Good Price Changes & Country Name ---
+ syr_damascus_steel_forges:0 "Damascus Steel Forges"
+ syr_damascus_steel_price:0 "Monopolization of Damascus Steel"
+ syr_fortified_mount_lebanon:0 "Fortified Mount Lebanon"
+ syr_phoenician_purple_workshops:0 "Phoenician Dye Workshops"
+ syr_palmyrene_oasis_revival:0 "Restored Oasis of Palmyra"
+ syr_citadel_and_bazaars_of_aleppo:0 "Citadel and Bazaars of Aleppo"
+ syr_dead_sea_scrolls_shrine:0 "Repository of the Dead Sea Scrolls"
+ syr_dead_sea_scrolls_zeal:0 "Zeal of the Sacred Scrolls"
+ syr_third_impact_modifier:0 "Ascendancy of the Third Impact"
+ ASSYRIAN_EMPIRE:0 "Assyrian Empire"
+ ASSYRIAN_EMPIRE_ADJ:0 "Assyrian"
+ syr_hittite_bronze_mines:0 "Anatolian Copper Workings"
+ syr_hittite_copper_price:0 "Revival of Anatolian Copper"
+ syr_mesopotamian_irrigation:0 "Restored Mesopotamian Canals"
+ syr_mesopotamian_industrial_hubs:0 "Mesopotamian Industrial Hubs"
+ syr_dilmun_trade_monopoly:0 "Legacy of Dilmun Commerce"
+ syr_persian_military_synthesis:0 "Syro-Persian High Command"

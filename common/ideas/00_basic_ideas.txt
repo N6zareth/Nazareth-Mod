@@ -332,7 +332,7 @@ trade_ideas = {
   	}
 	merchant_adventures = {
         light_ship_cost = -0.5	
-        light_ship_power = -0.5
+        light_ship_power = 0.25
 	}
 	national_trade_policy = {
 		trade_efficiency = 0.1

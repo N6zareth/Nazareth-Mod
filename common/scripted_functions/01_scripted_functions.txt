@@ -11,6 +11,22 @@ can_colonize_province = {
 			always = no
 		}
 	}
+	condition = { # Colonial nations may only colonize provinces adjacent to their own territory
+		tooltip = "nazy_colonial_nation_adjacent_only_tt"
+		potential = {
+			FROM = {
+				is_colonial_nation = yes
+			}
+			NOT = {
+				any_neighbor_province = {
+					owned_by = FROM
+				}
+			}
+		}
+		allow = {
+			always = no
+		}
+	}
 }
 
 can_make_state = {

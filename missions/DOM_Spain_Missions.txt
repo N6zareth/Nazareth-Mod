@@ -448,34 +448,18 @@ dom_cas_missions_1_b = {
 		required_missions = { }
 		position = 4
 		provinces_to_highlight = {
-			OR = {
-				province_id = 1298
-				province_id = 1295
-				AND = {
-					OR = {
-						province_id = 213
-						province_id = 220
-					}
-					OR = {
-						has_trade_building_trigger = no
-						NOT = { owned_by = ROOT }
-					}
+			AND = {
+				OR = {
+					province_id = 213
+					province_id = 220
+				}
+				OR = {
+					has_trade_building_trigger = no
+					NOT = { owned_by = ROOT }
 				}
 			}
 		}
 		trigger = {
-			1295 = {
-				trade_share = {
-					country = ROOT
-					share = 70
-				}
-			}
-			1298 = {
-				trade_share = {
-					country = ROOT
-					share = 15
-				}
-			}
 			213 = {
 				has_trade_building_trigger = yes
 				owned_by = ROOT

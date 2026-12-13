@@ -1,13 +1,13 @@
-add_core = FKN
+add_core = WBG
 discovered_by = muslim
 discovered_by = eastern
 discovered_by = western
 discovered_by = ottoman
-owner = FKN
+owner = WBG
 culture = franconian
 religion = catholic
 hre = yes
-controller = FKN
+controller = WBG
 is_city = yes
 base_tax = 3
 base_manpower = 3

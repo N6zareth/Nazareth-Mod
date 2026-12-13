@@ -1,0 +1,63 @@
+syr_damascus_steel_forges = {
+	trade_goods_size = 4.0
+}
+
+syr_fortified_mount_lebanon = {
+	local_development_cost = -0.40
+	province_trade_power_value = 50
+}
+
+syr_palmyrene_oasis_revival = {
+	trade_goods_size_modifier = 0.20
+	local_manpower = 5.0
+}
+
+syr_phoenician_purple_workshops = {
+	trade_value_modifier = 2.00
+}
+
+syr_citadel_and_bazaars_of_aleppo = {
+	province_trade_power_modifier = 0.50
+	trade_value_modifier = 0.50
+}
+
+syr_dead_sea_scrolls_shrine = {
+	local_missionary_strength = 0.02
+}
+
+syr_dead_sea_scrolls_zeal = {
+	war_taxes_cost_modifier = -1.00
+	warscore_cost_vs_other_religion = -0.10
+}
+
+syr_third_impact_modifier = {
+	artillery_fire = 0.5
+	warscore_from_battles_modifier = 0.10
+}
+
+syr_hittite_bronze_mines = {
+	trade_goods_size = 1.5
+}
+
+syr_mesopotamian_irrigation = {
+	trade_goods_size_modifier = 0.10
+	province_trade_power_value = 5
+}
+
+syr_mesopotamian_industrial_hubs = {
+	allowed_num_of_buildings = 2
+	allowed_num_of_manufactories = 1
+        trade_goods_size = 0.33    
+}
+
+syr_dilmun_trade_monopoly = {
+	global_trade_goods_size_modifier = 0.10
+	trade_efficiency = 0.10
+}
+
+syr_persian_military_synthesis = {
+	max_general_fire = 1
+	max_general_shock = 1
+	leader_land_fire = 1
+	leader_land_shock = 1
+}

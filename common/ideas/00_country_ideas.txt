@@ -14272,14 +14272,14 @@ irish_ideas = {
 		fire_damage = 0.075
 	}
 	more_than_irish = {
-		development_cost = -0.1
+		curia_powers_cost = -0.10
 	}
 	loyal_catholics = {
 		papal_influence = 1
 		global_heretic_missionary_strength = 0.02
 	}
 	ire_abundant_harvests = {
-		global_trade_goods_size_modifier = 0.10
+		global_manpower_modifier = 0.20
 	}
 	unconquerable_ireland = {
 		war_exhaustion = -0.02
@@ -14318,14 +14318,14 @@ GIR_ideas = {
 		fire_damage = 0.075
 	}
 	more_than_irish = {
-		development_cost = -0.1
+		curia_powers_cost = -0.10
 	}
 	loyal_catholics = {
 		papal_influence = 1
 		global_heretic_missionary_strength = 0.02
 	}
 	ire_abundant_harvests = {
-		global_trade_goods_size_modifier = 0.10
+		global_manpower_modifier = 0.20
 	}
 	unconquerable_ireland = {
 		war_exhaustion = -0.02

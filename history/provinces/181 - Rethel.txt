@@ -26,8 +26,5 @@ discovered_by = ottoman
 1789.5.5 = { base_tax = 10 base_production = 10 }
 add_core = BUR
 fort_15th = yes
-1444.11.11 = { 
-	remove_core = BUR
-}
 owner = BUR
 controller = BUR

@@ -1,24 +1,24 @@
 syr_damascus_steel_forges = {
-	trade_goods_size = 4.0
+	trade_goods_size = 2.0
 }
 
 syr_fortified_mount_lebanon = {
-	local_development_cost = -0.40
-	province_trade_power_value = 50
+	local_development_cost = -0.35
+	province_trade_power_value = 25
 }
 
 syr_palmyrene_oasis_revival = {
-	trade_goods_size_modifier = 0.20
+	trade_goods_size_modifier = 0.05
 	local_manpower = 5.0
 }
 
 syr_phoenician_purple_workshops = {
-	trade_value_modifier = 2.00
+	trade_value_modifier = 1.00
 }
 
 syr_citadel_and_bazaars_of_aleppo = {
-	province_trade_power_modifier = 0.50
-	trade_value_modifier = 0.50
+	province_trade_power_modifier = 0.25
+	trade_value_modifier = 0.25
 }
 
 syr_dead_sea_scrolls_shrine = {
@@ -47,7 +47,7 @@ syr_mesopotamian_irrigation = {
 syr_mesopotamian_industrial_hubs = {
 	allowed_num_of_buildings = 2
 	allowed_num_of_manufactories = 1
-        trade_goods_size = 0.33    
+    trade_goods_size = 0.33    
 }
 
 syr_dilmun_trade_monopoly = {

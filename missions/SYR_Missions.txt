@@ -56,7 +56,6 @@ syr_missions_slot_1 = {
 			NOT = { religion = shiite }
 		}
 		trigger = {
-			854 = { religion = shiite }
 			4976 = { religion = shiite }
 			364 = { religion = shiite }
 			379 = { religion = shiite }

@@ -17678,7 +17678,8 @@ samoan_ideas = { #Credit to James Beaumont
 
 ISR_ideas = {
 	start = {
-		global_manpower_modifier = 0.2
+		global_manpower_modifier = 0.125
+		morale_damage = 0.125
 	}
 	
 	bonus = {

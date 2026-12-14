@@ -1682,10 +1682,26 @@ poland_sca_slot_3_a = {
 									valid_for_personal_unions_trigger = yes 
 								}
 							}
-							add_casus_belli = {
-								type = cb_restore_personal_union
-								months = 300
-								target = HUN
+							slovakia_area = { 
+								limit = { 
+									NOT = { is_core = ROOT } 
+									NOT = { is_permanent_claim = ROOT } 
+								}
+								add_permanent_claim = ROOT 
+							}
+							alfold_area = { 
+								limit = { 
+									NOT = { is_core = ROOT } 
+									NOT = { is_permanent_claim = ROOT } 
+								}
+								add_permanent_claim = ROOT 
+							}
+							transdanubia_area = { 
+								limit = { 
+									NOT = { is_core = ROOT } 
+									NOT = { is_permanent_claim = ROOT } 
+								}
+								add_permanent_claim = ROOT 
 							}
 						}
 						else = {
@@ -1786,10 +1802,26 @@ poland_sca_slot_3_a = {
 						}
 						has_country_flag = pol_denied_pu_flag
 					}
-					add_casus_belli = {
-						type = cb_restore_personal_union
-						months = 300
-						target = BOH
+					bohemia_area = { 
+						limit = { 
+							NOT = { is_core = ROOT } 
+							NOT = { is_permanent_claim = ROOT }  
+						}
+						add_permanent_claim = ROOT 
+					}
+					erzgebirge_area = { 
+						limit = { 
+							NOT = { is_core = ROOT } 
+							NOT = { is_permanent_claim = ROOT } 
+						}
+						add_permanent_claim = ROOT 
+					}
+					moravia_area = { 
+						limit = { 
+							NOT = { is_core = ROOT } 
+							NOT = { is_permanent_claim = ROOT } 
+						}
+						add_permanent_claim = ROOT 
 					}
 				}
 				else = {
@@ -3760,14 +3792,12 @@ poland_sca_slot_4_e = {
 		effect = { 
 			custom_tooltip = pol_if_completed_via_embrago
 			tooltip = { 
-				1 = { 
-					owner = { 
-						reverse_add_casus_belli = { 
-							type = cb_restore_personal_union
-							months = 300
-							target = POL 
-						}
+				poland_region = {
+					limit = { 
+						NOT = { is_core = ROOT } 
+						NOT = { is_permanent_claim = ROOT } 
 					}
+					add_permanent_claim = ROOT 
 				}
 				scandinavia_region = {
 					limit = { 
@@ -3943,14 +3973,12 @@ poland_sca_slot_4_plc_3 = {
 		effect = { 
 			custom_tooltip = pol_if_completed_via_embrago
 			tooltip = { 
-				1 = { 
-					owner = { 
-						reverse_add_casus_belli = { 
-							type = cb_restore_personal_union
-							months = 300
-							target = PLC
-						}
+				poland_region = {
+					limit = { 
+						NOT = { is_core = ROOT } 
+						NOT = { is_permanent_claim = ROOT } 
 					}
+					add_permanent_claim = ROOT 
 				}
 				scandinavia_region = {
 					limit = { 
@@ -3992,19 +4020,16 @@ poland_sca_slot_4_plc_3 = {
 							owner = { 
 								NOT = { alliance_with = ROOT }
 								NOT = { is_subject_of = ROOT }
-								valid_for_personal_unions_trigger = yes 
 								trade_embargo_by = ROOT
 							}
 						}
 					}
-					1 = { 
-						owner = { 
-							reverse_add_casus_belli = { 
-								type = cb_restore_personal_union
-								months = 300
-								target = ROOT
-							}
+					poland_region = {
+						limit = { 
+							NOT = { is_core = ROOT } 
+							NOT = { is_permanent_claim = ROOT } 
 						}
+						add_permanent_claim = ROOT 
 					}
 					add_country_modifier = {
 						name = pol_winter_preparations_modifier
@@ -4020,16 +4045,7 @@ poland_sca_slot_4_plc_3 = {
 				}
 				else_if = {
 					limit = { 
-						1 = { 
-							OR = { 
-								owned_by = ROOT 
-								owner = {
-									NOT = { alliance_with = ROOT }  
-									valid_for_personal_unions_trigger = no 
-									NOT = { is_subject_of = ROOT }
-								} 
-							}
-						}
+						1 = { owned_by = ROOT } 
 					}
 					add_country_modifier = {
 						name = pol_winter_preparations_modifier

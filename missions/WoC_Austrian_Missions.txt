@@ -3148,14 +3148,12 @@ WoC_austria_4 = {
 
 			custom_tooltip = SEPERATOR_TOOLTIP
 
-			complex_dynamic_effect = {
-				first_custom_tooltip = HAB_IF_POLAND_BELOW_300_DEV
-				first_limit = "
-					surpass_poland_complex_scripted_trigger = yes
-				"
-				first_effect = "
-					austria_surpass_poland_effect = yes
-				"
+			poland_region = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
 			}
 		} 
 	}

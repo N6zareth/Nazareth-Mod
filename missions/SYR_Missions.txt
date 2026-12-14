@@ -27,7 +27,7 @@ syr_missions_slot_1 = {
 			382 = {
 				add_province_modifier = {
 					name = "syr_damascus_steel_forges"
-					duration = 9125
+					duration = -1
 				}
 			}
 			change_price = {
@@ -103,7 +103,7 @@ syr_missions_slot_1 = {
 			override_country_name = ASSYRIAN_EMPIRE
 			add_country_modifier = {
 				name = "syr_third_impact_modifier"
-				duration = 9125
+				duration = -1
 			}
 			maghreb_region = {
 				limit = {
@@ -143,7 +143,7 @@ syr_missions_slot_2 = {
 			4966 = {
 				add_province_modifier = {
 					name = "syr_fortified_mount_lebanon"
-					duration = 9125
+					duration = -1
 				}
 				if = {
 					limit = {
@@ -212,42 +212,42 @@ syr_missions_slot_2 = {
 				change_trade_goods = copper
 				add_province_modifier = {
 					name = "syr_hittite_bronze_mines"
-					duration = 9125
+					duration = -1
 				}
 			}
 			324 = {
 				change_trade_goods = copper
 				add_province_modifier = {
 					name = "syr_hittite_bronze_mines"
-					duration = 9125
+					duration = -1
 				}
 			}
 			4307 = {
 				change_trade_goods = copper
 				add_province_modifier = {
 					name = "syr_hittite_bronze_mines"
-					duration = 9125
+					duration = -1
 				}
 			}
 			323 = {
 				change_trade_goods = copper
 				add_province_modifier = {
 					name = "syr_hittite_bronze_mines"
-					duration = 9125
+					duration = -1
 				}
 			}
 			1848 = {
 				change_trade_goods = copper
 				add_province_modifier = {
 					name = "syr_hittite_bronze_mines"
-					duration = 9125
+					duration = -1
 				}
 			}
 			change_price = {
 				trade_goods = copper
 				key = syr_hittite_copper_price
 				value = 0.33
-				duration = 9125
+				duration = 9000
 			}
 		}
 	}
@@ -290,7 +290,7 @@ syr_missions_slot_3 = {
 				}
 				add_province_modifier = {
 					name = "syr_phoenician_purple_workshops"
-					duration = 9125
+					duration = -1
 				}
 			}
 		}
@@ -419,7 +419,7 @@ syr_missions_slot_3 = {
 			mashriq_region = {
 				add_province_modifier = {
 					name = "syr_mesopotamian_irrigation"
-					duration = 9125
+					duration = -1
 				}
 			}
 		}
@@ -477,7 +477,7 @@ syr_missions_slot_4 = {
 			405 = {
 				add_province_modifier = {
 					name = "syr_palmyrene_oasis_revival"
-					duration = 9125
+					duration = -1
 				}
 			}
 		}
@@ -526,7 +526,7 @@ syr_missions_slot_4 = {
 		effect = {
 			add_country_modifier = {
 				name = "syr_dilmun_trade_monopoly"
-				duration = 9125
+				duration = -1
 			}
 		}
 	}
@@ -563,7 +563,7 @@ syr_missions_slot_5 = {
 			377 = {
 				add_province_modifier = {
 					name = "syr_citadel_and_bazaars_of_aleppo"
-					duration = 9125
+					duration = -1
 				}
 			}
 		}

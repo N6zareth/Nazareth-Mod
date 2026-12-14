@@ -883,7 +883,6 @@ FRA_ideas = {
 	
 	fra_taille = {
 		global_tax_modifier = 0.15
-		development_cost = -0.1
 	}
 	lessons_hundred_years_war = {
 		army_tradition = 0.5

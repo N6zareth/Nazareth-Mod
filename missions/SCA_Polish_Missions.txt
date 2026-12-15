@@ -1682,26 +1682,10 @@ poland_sca_slot_3_a = {
 									valid_for_personal_unions_trigger = yes 
 								}
 							}
-							slovakia_area = { 
-								limit = { 
-									NOT = { is_core = ROOT } 
-									NOT = { is_permanent_claim = ROOT } 
-								}
-								add_permanent_claim = ROOT 
-							}
-							alfold_area = { 
-								limit = { 
-									NOT = { is_core = ROOT } 
-									NOT = { is_permanent_claim = ROOT } 
-								}
-								add_permanent_claim = ROOT 
-							}
-							transdanubia_area = { 
-								limit = { 
-									NOT = { is_core = ROOT } 
-									NOT = { is_permanent_claim = ROOT } 
-								}
-								add_permanent_claim = ROOT 
+							add_casus_belli = {
+								type = cb_restore_personal_union
+								months = 300
+								target = HUN
 							}
 						}
 						else = {
@@ -1802,26 +1786,10 @@ poland_sca_slot_3_a = {
 						}
 						has_country_flag = pol_denied_pu_flag
 					}
-					bohemia_area = { 
-						limit = { 
-							NOT = { is_core = ROOT } 
-							NOT = { is_permanent_claim = ROOT }  
-						}
-						add_permanent_claim = ROOT 
-					}
-					erzgebirge_area = { 
-						limit = { 
-							NOT = { is_core = ROOT } 
-							NOT = { is_permanent_claim = ROOT } 
-						}
-						add_permanent_claim = ROOT 
-					}
-					moravia_area = { 
-						limit = { 
-							NOT = { is_core = ROOT } 
-							NOT = { is_permanent_claim = ROOT } 
-						}
-						add_permanent_claim = ROOT 
+					add_casus_belli = {
+						type = cb_restore_personal_union
+						months = 300
+						target = BOH
 					}
 				}
 				else = {

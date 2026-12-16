@@ -1500,3 +1500,26 @@ blessed_construction_act = {
 		factor = 1
 	}
 }
+the_citrus_statute = {
+	monarch_power = ADM
+	
+	potential = {
+		has_idea_group = humanist_ideas
+		has_idea_group = maritime_ideas
+	}
+	
+	allow = {
+		full_idea_group = humanist_ideas
+		full_idea_group = maritime_ideas
+	}	
+	
+	global_tax_modifier = 0.2
+	sunk_ship_morale_hit_recieved = -0.25
+	
+	effect = {}
+	removed_effect = {}
+	ai_will_do = {
+		factor = 0.6
+	}
+}
+

@@ -9,12 +9,13 @@
 
 #Naz Trade Nodes
  carribean_trade:0 "New World"
- english_channel:0 "Low Countries"
- north_sea:0 "British Isles"
- rheinland:0 "Bavaria"
+ english_channel:0 "English Channel"
+ north_sea:0 "The Isles"
+ rheinland:0 "Lower Rhine"
  saxony:0 "Saxony"
  wien:0 "Vienna"
  tunis:0 "Maghreb"
+ sevilla:0 "Gibraltar"
  basra:0 "Bahrain and Lower Arabs"
  doab:0 "Aryavarta"
  lahore:0 "Afghanistan"

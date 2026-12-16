@@ -108,7 +108,7 @@ formalized_measures = {
 		full_idea_group = economic_ideas
 	}	
 
-	global_tax_modifier = 0.10
+	mercenary_cost = -0.25
 	republican_tradition = 0.2
 
 	effect = {}

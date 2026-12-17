@@ -85,4 +85,11 @@ spriteTypes = {
         noOfFrames = 1
         noOfDirections = 1
     }
+
+    spriteType = {
+        name = "GFX_idea_hardened_marines"
+        texturefile = "gfx/interface/hardened_marines.dds"
+        noOfFrames = 1
+        effectFile = "gfx/FX/buttonstate_linear.lua"
+    }
 }

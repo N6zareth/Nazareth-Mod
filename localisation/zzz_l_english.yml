@@ -112,3 +112,7 @@
  restore_aragon_spain_color_decision_title:0 "Restore Aragonese Colors"
  restore_aragon_spain_color_decision_desc:0 "Restore our country's color to the traditional Aragonese colors."
  nazy_colonial_nation_adjacent_only_tt:0 "Colonial nations can only colonize provinces adjacent to their own territory."
+ hardened_marines:0 "Hardened Marines"
+ hardened_marines_desc:0 "Years of naval campaigning have forged our marines into disciplined veterans, ready for brutal ship-to-shore assaults.\n\n§GIdea effect:§! §G+25%§! Sailor Recovery Speed.\n§GMaritime idea effect:§! Marines receive §G-10%§! shock damage received.\n§YNote:§! The marine shock bonus applies via the §YHardened Marines§! country modifier (check Government/Country Modifiers tab)."
+ nazy_hardened_marines:0 "Hardened Marines"
+ desc_nazy_hardened_marines:0 "Our marines are drilled for brutal ship-to-shore assaults and take less shock damage. Marines receive §G-10%§! shock damage received."

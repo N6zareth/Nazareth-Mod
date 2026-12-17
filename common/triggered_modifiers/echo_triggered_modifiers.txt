@@ -146,3 +146,4 @@ Ahead_of_time = {
 	army_tradition = 1
 	navy_tradition = 1
 }
+

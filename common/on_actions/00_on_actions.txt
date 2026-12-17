@@ -2047,6 +2047,17 @@ on_siberian_pulse = {
 
 # country random events
 on_monthly_pulse = {
+	if = {
+		limit = { has_idea = hardened_marines has_idea_group = maritime_ideas }
+		if = {
+			limit = { NOT = { has_country_modifier = nazy_hardened_marines } }
+			add_country_modifier = { name = nazy_hardened_marines duration = -1 }
+		}
+	}
+	else_if = {
+		limit = { has_country_modifier = nazy_hardened_marines }
+		remove_country_modifier = nazy_hardened_marines
+	}
 }
 on_yearly_pulse = {
 	events = {

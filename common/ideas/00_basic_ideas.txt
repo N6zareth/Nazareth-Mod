@@ -743,9 +743,9 @@ maritime_ideas = {
 		movement_speed_in_fleet_modifier = 1 
 	}
 
-	merchant_traditions = {
-		naval_tradition_from_trade = 1.0
-		trade_range_modifier = 0.25
+	hardened_marines = {
+		sailors_recovery_speed = 0.25
+		# Marine-only -10% shock damage received is applied via country modifier nazy_hardened_marines.
 	}
 	merchant_marine = {
 		global_sailors_modifier = 0.5
@@ -759,8 +759,9 @@ maritime_ideas = {
 		naval_forcelimit_modifier = 0.5
 		ship_power_propagation = 0.25
 	}
-	ships_penny = {
-		global_ship_cost = -0.1
+	merchant_traditions = {
+		naval_tradition_from_trade = 1.0
+		trade_range_modifier = 0.25
 	}
 	sea_hawks = {
 		global_naval_engagement_modifier = 0.1

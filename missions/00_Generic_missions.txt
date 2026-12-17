@@ -137,6 +137,9 @@ military_missions = { #Series name is displayed over the slot?
 				is_capital_of = ROOT
 			}
 			NOT = { owned_by = ROOT }
+			NOT = { area = erzgebirge_area }
+			NOT = { area = bohemia_area }
+			NOT = { area = moravia_area }
 		}
 		trigger = {
 			custom_trigger_tooltip = {
@@ -144,7 +147,12 @@ military_missions = { #Series name is displayed over the slot?
 				capital_scope = {
 					region_for_scope_province = {
 						type = all
-						owned_by = ROOT #Subjects won't count, empty provinces will need to be colonized.
+						OR = {
+							owned_by = ROOT #Subjects won't count, empty provinces will need to be colonized.
+							area = erzgebirge_area
+							area = bohemia_area
+							area = moravia_area
+						}
 					}
 				}
 			}

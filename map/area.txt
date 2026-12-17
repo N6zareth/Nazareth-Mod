@@ -889,7 +889,7 @@ upper_franconia_area = {  #4
 }
 upper_swabia_area = {  #4 (East Swabia)
 
-	68 1868 4711 1872 
+	1868 4711 1872 68 4710 
 }
 northern_saxony_area = {  #4 (Saxe-Altmark)
 
@@ -919,7 +919,7 @@ hinter_pommern_area = {  #3
 }
 tirol_area = {  #5
 
-	73 110 1768 4710 4758 
+	73 110 1768 4758 
 }
 austria_proper_area = {  #5
 
@@ -1198,7 +1198,7 @@ luristan_area = {  #4
 }
 north_kurdistan_area = {  #5
 
-	418 2306 2307 4295 4296 4302
+	418 2306 2307 4295 4296 4302 
 }
 khuzestan_area = {  #5
 
@@ -1212,7 +1212,7 @@ shahrizor_area = {  #4
 al_jazira_area = {  #5
 
 	color = { 92 200 92 }
-	407 2309 2314 4292 4970 2308
+	407 2309 2314 4292 4970 2308 
 }
 ########################################
 # Arabia				               #

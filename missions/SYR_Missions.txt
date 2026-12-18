@@ -615,16 +615,6 @@ syr_baghdad_metropolis = {
 				name = "syr_persian_military_synthesis"
 				duration = 9125
 			}
-			if = {
-				limit = {
-					NOT = { government = monarchy }
-				}
-				change_government = monarchy
-			}
-			unlock_government_reform = {
-				government_reform = egyptian_government
-			}
-			add_government_reform = egyptian_government
 		}
 	}
 }

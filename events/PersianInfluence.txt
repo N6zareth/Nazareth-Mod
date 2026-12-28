@@ -1,0 +1,123 @@
+namespace = persian_influence_events
+
+country_event = {
+	id = persian_influence_events.1000
+	title = persian_influence_events.1000.t
+	desc = persian_influence_events.1000.desc
+	picture = ARTWORK_eventPicture	
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			overlord = {
+				save_event_target_as = overlord_scope
+			}
+		}
+	}
+	#So be it
+	option = {
+		name = persian_influence_events.1000.a
+		hidden_effect = {
+			overlord = {
+				country_event = {
+					id = persian_influence_events.1001
+				}
+			}
+		}
+		grant_independence = yes
+		restore_country_color = yes
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = {
+	id = persian_influence_events.1001
+	title = persian_influence_events.1001.t
+	desc = persian_influence_events.1001.desc
+	picture = ARTWORK_eventPicture	
+	is_triggered_only = yes
+	
+	#Curses
+	option = {
+		name = persian_influence_events.1001.a
+		tooltip = { FROM = { grant_independence = yes restore_country_color = yes } }
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = {
+	id = persian_influence_events.2000
+	title = persian_influence_events.2000.t
+	desc = persian_influence_events.2000.desc
+	picture = ARTWORK_eventPicture	
+	is_triggered_only = yes
+	
+	#Curses
+	option = {
+		name = persian_influence_events.2000.a
+		custom_tooltip = persian_influence_events.2000.a.tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_subject_of_type = cultural_sphere_of_influence_subject }
+				country_event = {
+					id = persian_influence_events.2001
+				}
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = {
+	id = persian_influence_events.2001
+	title = persian_influence_events.2001.t
+	desc = persian_influence_events.2001.desc
+	picture = ARTWORK_eventPicture	
+	is_triggered_only = yes
+	
+	#So be it
+	option = {
+		name = persian_influence_events.2001.a
+		grant_independence = yes
+		restore_country_color = yes
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = {
+	id = persian_influence_events.3000
+	title = persian_influence_events.3000.t
+	desc = persian_influence_events.3000.desc
+	picture = COUNTRY_COLLAPSE_eventPicture	
+	is_triggered_only = yes
+	
+	#Curses
+	option = {
+		name = persian_influence_events.3000.a
+		custom_tooltip = persian_influence_events.2000.a.tt
+		hidden_effect = {
+			every_subject_country = {
+				limit = { is_subject_of_type = cultural_sphere_of_influence_subject }
+				country_event = {
+					id = persian_influence_events.3001
+				}
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = {
+	id = persian_influence_events.3001
+	title = persian_influence_events.3001.t
+	desc = persian_influence_events.3001.desc
+	picture = ARTWORK_eventPicture	
+	is_triggered_only = yes
+	
+	#So be it
+	option = {
+		name = persian_influence_events.3001.a
+		grant_independence = yes
+		restore_country_color = yes
+		ai_chance = { factor = 1 }
+	}
+}

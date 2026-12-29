@@ -13053,7 +13053,7 @@ YEM_ideas = {
 
 RAS_ideas = {
 	start = {
-		infantry_power = 0.1
+		infantry_power = 0.15
 		global_manpower_modifier = 0.2
 	}
 	bonus = {
@@ -13065,7 +13065,7 @@ RAS_ideas = {
 	free = yes
 	
 	ras_living_imam = {
-		land_morale = 0.1
+		land_morale = 0.15
 	}
 	ras_yemeni_highlands = {
 		global_trade_goods_size_modifier = 0.1
@@ -13085,6 +13085,7 @@ RAS_ideas = {
 	}
 	ras_salt_in_water = {
 		leader_land_shock = 1
+		shock_damage = 0.15
 	}
 	ras_secure_trade_monopolies = {
 		trade_efficiency = 0.1
@@ -13419,7 +13420,7 @@ IRQ_ideas = {
 SYR_ideas = {
 	start = {	
 		manpower_in_true_faith_provinces = 0.2
-		state_governing_cost = -0.1
+	    development_cost = -0.1
 	}
 	bonus = {
 		discipline = 0.05
@@ -13430,29 +13431,27 @@ SYR_ideas = {
 	free = yes
 	
 	nazy_syria_1 = {
-		development_cost = -0.1
 		num_accepted_cultures = 1
 	}
 	nazy_syria_7 = {
-		morale_damage = 0.125
-		morale_damage_received = -0.125
+		global_spy_defence = 0.15
 	}
 	nazy_syria_3 = {
-		global_unrest = -1
+		max_general_fire = 1
+		leader_land_fire = 1
 	}
 	nazy_syria_2 = {
-		merchants = 1
-		trade_steering = 0.1
+		global_trade_goods_size_modifier = 0.1
 	}
 	nazy_syria_5 = {
 		envoy_travel_time = -0.5
 		improve_relation_modifier = 0.125
 	}
 	nazy_syria_6 = {
-		fort_maintenance_modifier = -0.2
+		fire_damage = 0.1
 	}
 	nazy_syria_4 = {
-		global_spy_defence = 0.15
+		artillery_power = 0.15
 	}
 }
 

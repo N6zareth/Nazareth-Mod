@@ -6,7 +6,6 @@ economic_golden_age = {
 military_golden_age = {
 	land_morale = 0.1
 	naval_morale = 0.1
-	discipline = 0.05
 }
 
 qolu_2colonists = {
